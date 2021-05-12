@@ -1,0 +1,55 @@
+In order to install WRF4G, an installation script is provided. Type the command below on your shell terminal:
+
+```
+#!sh
+$ wget --no-check-certificate -O- https://meteo.unican.es/work/WRF4G/install.sh | bash
+==========================
+WRF4G installation script
+==========================
+
+--> Downloading wrf4g_x86_64_versions from https://meteo.unican.es/work/WRF4G ...
+
+2015-02-13 13:07:09 URL:https://meteo.unican.es/work/WRF4G/wrf4g_x86_64_versions [36/36] -> "wrf4g_x86_64_versions" [1]
+
+This script will install WRF4G version: 2.2.1
+
+--> Downloading wrf4g-2.2.1-x86_64.tar.gz from https://meteo.unican.es/work/WRF4G ...
+
+2015-02-13 13:07:09 URL:https://meteo.unican.es/work/WRF4G/wrf4g-2.2.1-x86_64.tar.gz [1486041/1486041] -> "wrf4g-2.0.0-x86_64.tar.gz" [1]
+
+--> Unpacking wrf4g-2.2.1-x86_64.tar.gz in directory /home/user ...
+
+====================================
+Installation of WRF4G 2.2.1 is done!
+====================================
+
+In order to work with WRF4G you have to enable its 
+environment with the command:
+
+    . /home/user/wrf4g/bin/wrf4g_init.sh
+
+You need to run the above command on every new shell you 
+open before using WRF4G, but just once per session.
+
+$ . /home/user/wrf4g/bin/wrf4g_init.sh
+```
+
+By default, it will install WRF4G on your current directory. But, you can download the installation script:
+
+```
+#!sh
+$ wget --no-check-certificate https://meteo.unican.es/work/WRF4G/install.sh
+}}}
+
+And run it manually:
+{{{
+#!sh
+$ bash ./install.sh [options]
+```
+The options available are:
+
+* -d, --dir DIRECTORY: Install WRF4G into a directory.
+* -V, --version: Version to install.
+* -h, --help: Print help text.
+
+{{Note|Foo|warn}}
