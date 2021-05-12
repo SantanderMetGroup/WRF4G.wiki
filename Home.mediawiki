@@ -9,26 +9,25 @@ See the following [http://www.meteo.unican.es/work/WRF4G_Presentation.pdf presen
 == Documentation ==
 * [[Requirements]]
 * [[Installation Guide]]
- * [wiki:WRF4G2.0/Install Installation guide]
- * [wiki:WRF4G2.0/CLI Command line interface]
- * [wiki:WRF4G2.0/Resources How to configure computing resources]
- * [wiki:WRF4G2.0/Experiment How to configure an experiment]
-  * [wiki:WRF4G2.0/Ensemble How to create a multi-ensemble experiment]
-  * [wiki:WRF4G2.0/Preprocessor How to create preprocessor]
-  * [wiki:WRF4G2.0/Postprocessor How to create postprocessor]
-  * [wiki:WRF4G2.0/WRF4GFiles What is wrf4g_files directory?]
- * [wiki:WRF4G2.0/Geogrid How to create WRF geographical domain ]
- * [wiki:WRF4G2.0/WRFAPP How to configure WRF in WRF4G 2.x.x] 
- * [wiki:WRF4G2.0/Tutorial How to run a demo local experiment]
- * [wiki:WRF4G2.0/Tutorial2 How to run a demo grid experiment on ESR VO]
- * [wiki:WRF4G2.0/WRFReforecast How to run a reforecast experiment]
- * [wiki:WRF4G2.0/AdvancedConfiguration Advanced configuration]
- * [wiki:WRF4G2.0/FAQ FAQ]
+* [[Command line interface]]
+* [[Resources]]
+* [[Experiment]]
+* [Ensemble]]
+* [[Preprocessor]]
+* [[Postprocessor]]
+* [[WRF4GFiles]]
+* [[Geogrid]]
+* [[WRFAPP]]
+* [[Tutorial]]
+* [[Tutorial2]]
+* [[WRFReforecast]]
+* [[Advanced Configuration]]
+* [[FAQ]]
 
 == Citation ==
 If you are writing a research paper please cite:
 
-{{{#!properties
+```#!properties
 @article{fernandez-quiruelas_large-scale_2015,
 	series = {Special {Section}: {A} {Note} on {New} {Trends} in {Data}-{Aware} {Scheduling} and {Resource} {Provisioning} in {Modern} {HPC} {Systems}},
 	title = {Large-scale climate simulations harnessing clusters, grid and cloud infrastructures},
@@ -41,9 +40,7 @@ If you are writing a research paper please cite:
 	keywords = {Cloud, Grid, HPC, Hybrid DCIs, Regional climate model, WRF},
 	pages = {36--44},
 }
-}}}
-== WRF4G2.0 Wiki Index ==
-[[TitleIndex(WRF4G2.0,format=hierarchy,min=4)]]
+```
 
 == Problems ==
 If you have any problems, please [https://www.meteo.unican.es/trac/meteo/newticket?component=WRF4G&owner=carlos&cc=antonio send us a ticket!!]
