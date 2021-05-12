@@ -51,5 +51,3 @@ The options available are:
 * -d, --dir DIRECTORY: Install WRF4G into a directory.
 * -V, --version: Version to install.
 * -h, --help: Print help text.
-
-{{Note|Foo|warn}}
