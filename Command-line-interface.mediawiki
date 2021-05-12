@@ -1,5 +1,3 @@
-= CLI =
-
 '''wrf4g''' is a WRF4G's Command Line Interface (CLI) for managing WRF experiments. 
 
 == Available commands ==
