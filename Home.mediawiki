@@ -12,7 +12,7 @@ See the following [http://www.meteo.unican.es/work/WRF4G_Presentation.pdf presen
 * [[Command line interface]]
 * [[Resources]]
 * [[Experiment]]
-* [Ensemble]]
+* [[Ensemble]]
 * [[Preprocessor]]
 * [[Postprocessor]]
 * [[WRF4GFiles]]
@@ -23,6 +23,7 @@ See the following [http://www.meteo.unican.es/work/WRF4G_Presentation.pdf presen
 * [[WRFReforecast]]
 * [[Advanced Configuration]]
 * [[FAQ]]
+
 
 == Citation ==
 If you are writing a research paper please cite:
