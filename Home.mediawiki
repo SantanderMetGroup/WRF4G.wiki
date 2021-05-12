@@ -7,6 +7,7 @@ Given a list of computing resources that the user can access, WRF4G submits the 
 See the following [http://www.meteo.unican.es/work/WRF4G_Presentation.pdf presentation] for further information.
 
 == Documentation ==
+[[Requirements]]
  * [wiki:WRF4G2.0/Requirements Requirements]
  * [wiki:WRF4G2.0/Install Installation guide]
  * [wiki:WRF4G2.0/CLI Command line interface]
