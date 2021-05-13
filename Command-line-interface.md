@@ -1,8 +1,8 @@
-'''wrf4g''' is a WRF4G's Command Line Interface (CLI) for managing WRF experiments. 
+**wrf4g** is a WRF4G's Command Line Interface (CLI) for managing WRF experiments. 
 
-== Available commands ==
+# Available commands
 
-Type '''--help''' option obtain information about all commands:
+Type `--help` option obtain information about all commands:
 ```shell
 $ wrf4g --help
 WRF4G is a framework for the execution and monitoring of the WRF Modelling System 
