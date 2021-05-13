@@ -3,8 +3,7 @@
 == Available commands ==
 
 Type '''--help''' option obtain information about all commands:
-```
-#!sh
+```shell
 $ wrf4g --help
 WRF4G is a framework for the execution and monitoring of the WRF Modelling System 
 on Distributed Computing Infrastructure (DCIs onwards). For additional information, see http://meteo.unican.es/trac/wiki/WRF4G
