@@ -1,27 +1,34 @@
-In order to install WRF4G, an installation script is provided. Type the command below on your shell terminal:
+== Requirements ==
+WRF4G can be installed in any 64-bit linux operating systems. Thus, before installing WRF4G, you have to check the following requirements:
+* '''x86_64''' Linux :
+```
+#!sh
+[user@localhost ~]$ uname -p
+x86_64
+```
+* [http://www.python.org/ Python], version >= '''3.5''' 
+```
+#!sh
+[user@localhost ~]$ python -V
+Python 2.6.13
+```
+
+== Platform Notes ==
+
+WRF4G has been tested under the following operating systems:
+
+* '''Ubuntu 18.04 and 20.04''': Issues not known.
+* '''Centos 7 and 8''': Issues not known.
+
+== Install WRF4G ==
+WRF4G is a python package that can be installed with pip. The easiest way to install 
 
 ```
 #!sh
-$ wget --no-check-certificate -O- https://meteo.unican.es/work/WRF4G/install.sh | bash
-==========================
-WRF4G installation script
-==========================
+$ conda install pycrypto docopt sqlalchemy python-dateutil
+$ git clone https://github.com/SantanderMetGroup/WRF4G
+$ pip install .
 
---> Downloading wrf4g_x86_64_versions from https://meteo.unican.es/work/WRF4G ...
-
-2015-02-13 13:07:09 URL:https://meteo.unican.es/work/WRF4G/wrf4g_x86_64_versions [36/36] -> "wrf4g_x86_64_versions" [1]
-
-This script will install WRF4G version: 2.2.1
-
---> Downloading wrf4g-2.2.1-x86_64.tar.gz from https://meteo.unican.es/work/WRF4G ...
-
-2015-02-13 13:07:09 URL:https://meteo.unican.es/work/WRF4G/wrf4g-2.2.1-x86_64.tar.gz [1486041/1486041] -> "wrf4g-2.0.0-x86_64.tar.gz" [1]
-
---> Unpacking wrf4g-2.2.1-x86_64.tar.gz in directory /home/user ...
-
-====================================
-Installation of WRF4G 2.2.1 is done!
-====================================
 
 In order to work with WRF4G you have to enable its 
 environment with the command:
