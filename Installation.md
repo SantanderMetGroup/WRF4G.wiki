@@ -1,6 +1,4 @@
-# Installation
-
-## Requirements
+# Requirements
 
 WRF4G can be installed in any 64-bit linux operating systems. Before installing WRF4G, make sure that the _gcc_ compiler, _python3(>3.5)_ and _pip3_ are present in your environment.
 
@@ -11,7 +9,7 @@ WRF4G has been tested under the following operating systems:
 * Ubuntu 16.04, 18.04, 20.04 : Issues not known.
 * Centos 7: It is necesary to upgrade the default version of pip3 to the most recent. To do that you can run the following command: ```sudo pip3 install --upgrade pip```
 
-## Install
+# Install
 
 The recommended way to install WRF4G is by using the command ```pip3 install wrf4g```
 
