@@ -6,15 +6,13 @@ Given a list of computing resources that the user can access, WRF4G submits the 
 
 <img src="resources/images/wrf4g_workflow_ani.gif " width="480">
 
-# First steps with WRF4G
+## First steps with WRF4G
 
-The current version of WRF4G (3.0.0) can be installed in any Linux machine using the [wrf4g pip package][wrf4g_pip]. If you want to try new features, you can download the source code from the [WRF4G github site][wrf4g_github].
+The current version of WRF4G (3.0.2) can be installed in any Linux machine using the [wrf4g pip package][wrf4g_pip]. If you want to try new features, you can download the source code from the [WRF4G github site][wrf4g_github].
 
 If you are still using WRF4G 2.0, we encourage to upgrade to version 3.0. Documentation of WRF4G 2.0 can be accessed from the [old WRF4G site][wrf4g_2].
 
-
-
-# Citation
+## Citation
 
 If you are writing a research paper please cite:
 

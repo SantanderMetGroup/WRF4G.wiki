@@ -1,4 +1,6 @@
-# Creating a Pull Request
+# Publishing a release
+
+## Creating a Pull Request
 
 Once all the new changes for the next release have been added to our WRF4G github fork, it is time to create a Pull Request to merge our changes to WRF4G devel branch.
 
@@ -22,7 +24,7 @@ After, you just have to go to your repository's web page and click on the "New p
 
 Once all the new changes for the next release have been added to the devel branch and it is at a stable point, it's time to publish a new release.
 
-# Getting ready for a release
+## Getting ready for a release
 
 Once all the new changes for the next release have been added to the devel branch and it is at a stable point, it's time to publish a new release.
 
@@ -37,7 +39,7 @@ git tag 3.0.1 -m "Annotated Tag"
 git push --tags
 ```
 
-# Publishing a release in Pypi
+## Publishing a release in Pypi
 
 After having updated the main branch, it's time to publish the release. In order to do so, first we have to create the wheel and dist pip packages and then upload them to pypi (you'll need to have an account with access to the groups ​PyPI page).
 

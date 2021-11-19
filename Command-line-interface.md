@@ -1,9 +1,13 @@
+# Command line interface
+
 **wrf4g** is a WRF4G's Command Line Interface (CLI) for managing WRF experiments. 
 
-# Available commands
+## Available commands
 
 Type `--help` option obtain information about all commands:
+
 ```shell
+
 $ wrf4g --help
 WRF4G is a framework for the execution and monitoring of the WRF Modelling System 
 on Distributed Computing Infrastructure (DCIs onwards). For additional information, see http://meteo.unican.es/trac/wiki/WRF4G
@@ -32,9 +36,9 @@ wrf4g commands are:
 See 'wrf4g <command> --help' for more information on a specific command.
 ```
 
-`start` :
+`start`
 
-```
+```shell
 Start DRM4G daemon and ssh-agent. 
     
 Usage: 
@@ -46,8 +50,8 @@ Options:
    --disc-jobs          All available jobs on WRF4G will be discarded. 
 ```
 
-'''stop''':
-```
+`stop`
+```shell
 Stop DRM4G daemon and ssh-agent. 
     
 Usage: 
@@ -57,8 +61,10 @@ Options:
    --dbg    Debug mode.
 ```
 
-'''status''':
-```
+`status`
+
+```shell
+
 Check DRM4G daemon and ssh-agent. 
     
 Usage: 
@@ -68,8 +74,10 @@ Options:
    --dbg    Debug mode.
 ```
 
-'''conf''':
-```
+`conf`
+
+```shell
+
 Configure DRM4G daemon, scheduler, database and logging parameters.
                 
 Usage:  
@@ -79,9 +87,10 @@ Options:
    --dbg    Debug mode
 ```
 
+`exp`
 
-'''exp''' :
-```
+```shell
+
 Manage WRF4G experiments. 
     
 Usage: 
@@ -155,8 +164,10 @@ EXIT CODES
     255: Unexpected error
 ```
 
-'''rea''':
-```
+`rea`
+
+```shell
+
 Manage WRF4G realizations. 
     
 Usage: 
@@ -219,8 +230,10 @@ EXIT CODES
     255: Unexpected error
 ```
 
-'''job''' :
-```
+`job`
+
+```shell
+
 Get status and history and cancel jobs.
 
 Usage: 
@@ -264,8 +277,10 @@ Job field information:
    QUEUE                  Queue name.
 ```
 
-'''vcp''':
-```
+`vcp`
+
+```shell
+
 Virtual copy a command to copy files using different protocols.
         
 Usage:
@@ -289,8 +304,10 @@ Supported protocols:
     SFTP            sftp://www.meteo.unican.es/work/WRF4G.tar.gz
 ```
 
-'''host''':
-```
+`host`
+
+```shell
+
 Print information about the hosts available on WRF4G.
      
 Usage: 
@@ -315,8 +332,10 @@ Host field information:
     MAXQ          Max. queued jobs. 
 ```
 
-'''id''':
-```
+`id`
+
+```shell
+
 Manage identities for resources configuring private/public keys and grid credentials.
 
 Usage:  
