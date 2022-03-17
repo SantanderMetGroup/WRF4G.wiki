@@ -22,13 +22,13 @@ Configuration files and command line interface:
 
  How to create different kind of experiments with WRF4G:
 
- * Create a [reforecast experiment](Reforecast_Tutorial)
- * Create an [ensemble experiment](EnsembleExperiment)
+ * [Reforecast experiment](Reforecast_Tutorial)
+ * [Ensemble experiment](EnsembleExperiment)
 
  Advanced documentation:
 
  * How to customize your experiment with [Preprocessors](Preprocessor), [Postprocessors](Postprocessor) and [WRF4G_files](WRF4G_files).
- * Publishing a new [WRF4G release](Publishing-a-release) 
+ * [Publishing a new WRF4G release](Publishing-a-release) 
 
 
 ## Citation
