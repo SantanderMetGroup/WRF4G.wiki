@@ -90,7 +90,7 @@ Configure the `meteo` resource. If you do not have a private_key file, you can g
 
 ```shell
 
-#!sh
+
 [user@mycomputer~]$ wrf4g resource edit
 [meteo]
 enable            = true
@@ -108,7 +108,7 @@ max_jobs_in_queue = 6
 List and check if resource has been created successfully :
 
 ```shell
-#!sh
+
 [user@mycomputer~]$ wrf4g resource list
 RESOURCE            STATE               
 meteo               enabled
@@ -117,7 +117,7 @@ meteo               enabled
 1. Configure identity's resource copying the public key (`~/.ssh/id_rsa.pub`) to `authorized_keys` file on the remote frond-end, and adds the private key to the agent for the ssh authorization:
 
 ```shell
-#!sh
+
 [user@mycomputer~]$ wrf4g id meteo init 
 --> Starting ssh-agent ... 
 --> Adding private key to ssh-agent ... 
@@ -134,7 +134,6 @@ For configuring a EGI VO such as ESR accessed through user grid interface, follo
 
 1. Configure the `esrVO` resource. If the grid user interface has defined `LCG_GFAL_INFOSYS` and `MYPROXY_SERVER` variables, you do not have to indicate `bdii` and `myproxy_server` keys in your configuration: 
 ```shell
-#!sh
 [user@mycomputer~]$ wrf4g resource edit
 [esrVO]
 enable         = true
@@ -147,13 +146,13 @@ bdii           = bdii.grid.sara.nl:2170
 myproxy_server = px.grid.sara.nl
 ```1. List and check if resource has been created successfully :
 ```shell
-#!sh
+
 [user@mycomputer~]$ wrf4g resource list
 RESOURCE            STATE               
 esrVO               enabled
 ```1. List the CEs available on the `esr` VO: 
 ```shell
-#!sh
+
 [user@mycomputer~]$ wrf4g host list
 HID ARCH       JOBS(R/T) LRMS       HOST
 0   x86_64           0/0 cream-pbs  esrVO::cream.afroditi.hellasgrid.gr
@@ -207,7 +206,7 @@ HID ARCH       JOBS(R/T) LRMS       HOST
 48  x86_64           0/0 cream-pbs  esrVO::hepgrid97.ph.liv.ac.uk
 ```1. Create an identity for 7 days:
 ```shell
-#!sh
+
 [user@mycomputer~]$ wrf4g id esrVO init
 --> Create a local proxy credential ... 
 Insert your Grid password: 
@@ -221,7 +220,7 @@ Proxy Verify OK
 A proxy valid for 168 hours (7.0 days) for user /DC=es/DC=irisgrid/O=unican/CN=user now exists on px.grid.sara.nl.
 ```1. Check the timeleft of your identity:
 ```shell
-#!sh
+
 [user@mycomputer~]$ wrf4g id esrVO info 
 --> Grid credentials
 subject  : /DC=es/DC=irisgrid/O=unican/CN=user/CN=proxy/CN=proxy
