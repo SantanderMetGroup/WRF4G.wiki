@@ -33,6 +33,8 @@ date_time  = 1979-01-01_06:00:00 | 2010-12-31_18:00:00 | 36 hours | 1 days | 36 
 date_time  = 2011-08-20_12:00:00 | 2011-08-30_00:00:00 | 12 hours
              2011-09-23_12:00:00 | 2011-09-29_00:00:00 | 12 hours
 ```
+<img src="resources/images/esquema_lengths.png " width="560">
+
 
 * `chunk_restart`: Either yes or no (default value is yes). If you won't create a restart files when a chunk finishes. 
 * `calendar`: Either standard or no_leap (default value is standard). Type of calendar to create realizations. 

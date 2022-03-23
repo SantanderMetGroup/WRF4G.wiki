@@ -1,6 +1,8 @@
 # Resource Configuration
 
-The configuration file `resources.conf` is used to describe computing resources. When you start WRF4G, resources.conf file is copied under `~/.wrf4g/etc` directory if it does not exist. The file can be edit directly or by executing `wrf4g resource edit` command.
+The configuration file `resources.conf` is used to describe computing resources. When you start WRF4G, resources.conf file is copied under `~/.drm4g/etc` directory if it does not exist. The file can be edit directly or by executing `wrf4g resource edit` command.
+
+WRF4G relies on [DRM4G] to manage computing resources. Further information about how to configure computing resources can be found in the [DRM4G Documentation][DRM4G]
 
 ## Configuration format
 
@@ -232,3 +234,5 @@ path     : /home/user/.wrf4g/security/px.grid.sara.nl
 timeleft : 167:57:52  (7.0 days)
 ```
 That's it! Now, you can summit jobs to the `esr` VO. Keep in mind that you will have to renew your identity depending on the `proxy-lifetime` used.
+
+[DRM4G]: https://github.com/SantanderMetGroup/DRM4G/wiki
