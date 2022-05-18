@@ -28,6 +28,18 @@ git clone https://github.com/SantanderMetGroup/WRF4G
 pip install .
 ```
 
+Developers who want to modify WRF4G features should install WRF4G in developer mode following these steps:
+
+```bash
+pip uninstall drm4g wrf4g
+git clone https://github.com/SantanderMetGroup/DRM4G.git
+git clone https://github.com/SantanderMetGroup/WRF4G.git
+cd DRM4G
+pip install -e .
+cd ../WRF4G
+pip install -e .
+```
+
 ### Verifying the installation
 
 To check if WRF4G has been successfully installed you can run the following commands:
