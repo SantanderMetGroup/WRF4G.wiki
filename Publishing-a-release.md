@@ -33,7 +33,7 @@ When ready, all that needs to be done is merge it into the main, create a tag an
 ```bash
 git clone https://github.com/SantanderMetGroup/WRF4G.git
 git checkout main
-git merge --squash devel
+git merge devel
 git commit -v
 git tag 3.0.1 -m "Annotated Tag"
 git push --tags
