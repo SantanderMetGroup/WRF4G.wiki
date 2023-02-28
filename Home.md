@@ -4,7 +4,7 @@ WRF4G is a framework for executing and monitoring weather and climate experiment
 
 Given a list of computing resources that the user can access, WRF4G submits the experiment to them according to the experiment needs. Users can configure different (Distributed Computing Infrastructures (DCIs) such as HPC, Grid and Cloud resources. The output files are going to be stored depending on the resources used to run the simulations.
 
-<img src="resources/images/wrf4g_workflow_ani.gif " width="480">
+<img src="resources/images/wrf4g_workflow_ani.gif" width="480">
 
 ## Installation
 The current version of WRF4G (3.0.2) can be installed in any Linux machine using the [wrf4g pip package][wrf4g_pip]. If you want to try new features, you can download the source code from the [WRF4G github site][wrf4g_github]. More information about the installation process can be found in [Installation Instructions](Installation)
